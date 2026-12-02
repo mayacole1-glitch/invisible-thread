@@ -1,0 +1,46 @@
+:root {
+  /* Palette */
+  --acid: #e4ff3a;
+  --pink: #ff3ea5;
+  --cobalt: #1f3bff;
+  --red: #ff2a1f;
+  --black: #0a0a0a;
+  --white: #ffffff;
+  --grey-700: #2a2a2a;
+  --grey-400: #8a8a8a; /* on black: 6.0:1 (AA) */
+
+  /* Brushed aluminum, used for card previews */
+  --silver: linear-gradient(135deg, #f4f4f2 0%, #c9cbcc 22%, #eef0f0 45%, #aeb1b3 70%, #e3e5e5 100%);
+
+  /* Type */
+  --font-display: 'Bricolage Grotesque', 'Arial Black', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fs-xs: 0.8125rem;
+  --fs-sm: 0.9375rem;
+  --fs-md: 1.0625rem;
+  --fs-lg: 1.375rem;
+  --fs-xl: clamp(2rem, 9vw, 3.25rem);
+  --fs-2xl: clamp(2.75rem, 14vw, 5rem);
+
+  /* Space and shape */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --radius: 14px;
+  --radius-pill: 999px;
+  --tap: 52px; /* minimum tap target height */
+  --max-w: 32rem;
+
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur: 240ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur: 0ms;
+  }
+}
